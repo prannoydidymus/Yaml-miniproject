@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Student name
-        run: echo"Prannoy Didymus J"
+        run: echo "Prannoy Didymus J"
 
       - name: Department
         run: echo "Computer Science Engineering"
