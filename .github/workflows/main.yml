@@ -1,0 +1,31 @@
+---
+name: YAML source control with Github action
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  source_control:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Github version
+        run: git --version
+
+      - name: checkout repository
+        run: actions/checkout@v4
+
+      - name: Student name
+        run: echo"Prannoy Didymus J"
+
+      - name: Department
+        run: echo "Computer Science Engineering"
+
+      - name: Message
+        run: echo"This has been completed sucessfully"
