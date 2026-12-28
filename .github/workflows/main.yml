@@ -28,4 +28,4 @@ jobs:
         run: echo "Computer Science Engineering"
 
       - name: Message
-        run: echo"This has been completed sucessfully"
+        run: echo "This has been completed sucessfully"
